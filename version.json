@@ -1,1 +1,1 @@
-{"versionCode": 6, "versionName": "0.4.1", "apk": "https://raw.githubusercontent.com/RotFarmer/kaze-no-michi-updates/main/KazeNoMichi.apk", "notes": "Fixes being stuck in the character creator on phones (menus can scroll again). The interface now scales to your screen and works in portrait and landscape."}
+{"versionCode": 7, "versionName": "0.4.2", "apk": "https://raw.githubusercontent.com/RotFarmer/kaze-no-michi-updates/main/KazeNoMichi.apk", "notes": "No more compass or health bar. When you're hurt, the world loses its colour and the edges of the screen pulse red."}
