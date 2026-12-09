@@ -1,1 +1,1 @@
-{"versionCode": 104, "versionName": "0.9.56", "apk": "https://raw.githubusercontent.com/RotFarmer/kaze-no-michi-updates/main/KazeNoMichi.apk", "notes": "Loading is now an ink painting that fills in as the game loads, and Continue no longer freezes for minutes."}
+{"versionCode": 105, "versionName": "0.9.57", "apk": "https://raw.githubusercontent.com/RotFarmer/kaze-no-michi-updates/main/KazeNoMichi.apk", "notes": "Faster: towns load far quicker (Continue near Fushimi ~6x faster), smoother frame rate in towns."}
