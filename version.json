@@ -1,1 +1,1 @@
-{"versionCode": 257, "versionName": "0.9.207", "apk": "https://raw.githubusercontent.com/RotFarmer/kaze-no-michi-updates/main/KazeNoMichi.apk", "notes": "Trees sway from the root in the breeze instead of rippling; sharper far trees"}
+{"versionCode": 258, "versionName": "0.9.208", "apk": "https://raw.githubusercontent.com/RotFarmer/kaze-no-michi-updates/main/KazeNoMichi.apk", "notes": "Fixed a teahouse soft lock when closing a note over the shop; toasts fade cleanly"}
