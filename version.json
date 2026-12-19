@@ -1,1 +1,1 @@
-{"versionCode": 253, "versionName": "0.9.203", "apk": "https://raw.githubusercontent.com/RotFarmer/kaze-no-michi-updates/main/KazeNoMichi.apk", "notes": "New neighbours on the Inari approach: seed merchant, fishmonger, horse dealer; Yasuke lives below Inari; quick mizuna crop"}
+{"versionCode": 254, "versionName": "0.9.204", "apk": "https://raw.githubusercontent.com/RotFarmer/kaze-no-michi-updates/main/KazeNoMichi.apk", "notes": "Fixed a crash entering rooms; ferry drags no longer respawn you aboard; saves warn when storage is full; Back closes dialogs; smoother stairs"}
