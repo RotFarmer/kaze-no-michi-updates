@@ -1,1 +1,1 @@
-{"versionCode": 268, "versionName": "0.9.218", "apk": "https://raw.githubusercontent.com/RotFarmer/kaze-no-michi-updates/main/KazeNoMichi.apk", "notes": "Smoother frame rate: far-off people animate less often, less work per frame, resolution only drops when graphics are the limit"}
+{"versionCode": 269, "versionName": "0.9.219", "apk": "https://raw.githubusercontent.com/RotFarmer/kaze-no-michi-updates/main/KazeNoMichi.apk", "notes": "Fewer long frames: forests, towns and new people now load in small slices instead of all at once"}
